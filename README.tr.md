@@ -2,7 +2,11 @@
 
 <p align="center"><b>Dövüşçünü tarif et. Bütün kareleri, silahları ve oyun dosyalarını al.</b><br>Dövüşe hazır piksel karakterler yapan bir yapay zekâ skill'i. &nbsp;·&nbsp; <a href="README.md">English</a></p>
 
----
+```bash
+npx skills add lasombraz/pixel-brawl
+```
+
+<p align="center"><img src="docs/demo.gif" width="100%" alt="Bir istek yazılıyor. Gri duruş figürleri çıkıyor, samuraya boyanıyor, silah ve efekt alıyor."></p>
 
 ## Şunu de, bunu al
 
@@ -53,13 +57,21 @@ Samurayın kartları, tarifleri ve bitmiş sayfaları [`examples`](examples) kla
 
 ## Kurulum
 
-Node 18 veya üstü gerekir. Kurulacak paket yok. Bu klasörü yapay zekâ aracının skill klasörüne koy. Claude Code için bu `~/.claude/skills/pixel-brawl` klasörüdür. Sonra şöyle iste:
+Node 18 veya üstü gerekir. Kurulacak paket yok. Claude Code, Cursor ve diğer araçlar için tek komut yeter:
+
+```bash
+npx skills add lasombraz/pixel-brawl
+```
+
+Sonra şöyle iste:
 
 > pixel-brawl kullan. Lacivert kapüşonlu, kırmızı atkılı, yaylı bir ninja yap, Godot için.
 
+İstersen bu klasörü aracının skill klasörüne kendin de kopyalayabilirsin. Claude Code için bu `~/.claude/skills/pixel-brawl` klasörüdür.
+
 Boyanmış karakterler için aracının bir görsel modeline de erişmesi gerekir. Skill ona önce fiyatı söylemesini ve onayını beklemesini söyler.
 
-Elle de kullanabilirsin:
+Yapay zekâ aracı olmadan kullanmak için depoyu indirip şunları çalıştır:
 
 ```bash
 # kodla çizim
@@ -84,7 +96,7 @@ Bütün alanlar ve dosyalar [SKILL.md](SKILL.md) içinde anlatılıyor (İngiliz
 
 ## Durum
 
-Sürüm 0.1. Boyama, Nano Banana 3 ile tek karakterde denendi. Phaser dosyaları Phaser 3.90 ile denendi. Godot dosyaları henüz Godot'ta açılmadı. Yalnızca yandan görünüm var.
+Sürüm 0.1. Boyama, Nano Banana 3 ile tek karakterde denendi. Fotoğraftan karakter yapma henüz denenmedi. Phaser dosyaları Phaser 3.90 ile denendi. Godot dosyaları henüz Godot'ta açılmadı. Yalnızca yandan görünüm var.
 
 ## Lisans
 

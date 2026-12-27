@@ -4,10 +4,23 @@
   "description": "Agent skill that makes combat-ready pixel-art characters, painted by any image model or drawn by code",
   "type": "module",
   "license": "MIT",
-  "engines": { "node": ">=18" },
-  "bin": { "pixel-brawl": "src/cli.js" },
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "pixel-brawl": "src/cli.js"
+  },
   "scripts": {
     "build": "node src/cli.js build --all",
     "test": "node --test"
-  }
+  },
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "pixel-art",
+    "gamedev",
+    "godot",
+    "phaser"
+  ],
+  "repository": "github:lasombraz/pixel-brawl"
 }

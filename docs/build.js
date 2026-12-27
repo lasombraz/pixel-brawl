@@ -123,3 +123,43 @@ picture('painted', () => {
   rows.forEach((result, row) => [1, 2, 3, 4].forEach((col, i) => paste(out, flat({ ...result, sheets: { ...result.sheets, fx: image(result.sheets.fx.width, result.sheets.fx.height) } }, 'slash', col), i * 110, row * 76)))
   return png(enlarge(out, 2))
 })
+
+// The demo: a wish is typed, poses appear, the painter fills them in, weapons and effects follow.
+const small = Object.fromEntries('A010101111101101 B110101110101110 C011100100100011 D110101101101110 E111100110100111 F111100110100100 G011100101101011 H101101111101101 I111010010010111 J001001001101010 K101101110101101 L100100100100111 M1000111011101011000110001 N10011101101110011001 O010101101101010 P110101110100100 Q010101101110011 R110101110101101 S011100010001110 T111010010010010 U101101101101111 V101101101101010 W1000110001101011101110001 X101101010101101 Y101101010010010 Z111001010100111 1010110010010111 2110001010100111 3110001010001110 .000000000000010 ,000000000010100 >100010001010100'.split(' ').map(g => [g[0], g.slice(1)]))
+const write = (img, text, x, y, color, size = 2) => {
+  for (const l of text) {
+    const dots = small[l] ?? '000000000000000', wide = dots.length / 5
+    ;[...dots].forEach((on, i) => on === '1' && box(img, x + (i % wide) * size, y + Math.floor(i / wide) * size, size, size, color))
+    x += (wide + 1) * size
+  }
+  return x
+}
+
+if (!only || only === 'demo') {
+  const { gif } = await import('./gif.js')
+  const w = 320, h = 150, ground = 132, frames = [], wish = ['> A YOUNG SAMURAI, BLACK TOPKNOT,', '  CRIMSON KIMONO, NAVY HAKAMA'], total = wish.join('').length
+  const drawn = render(mannequin(spec('hero'))), bare = r => ({ ...r, sheets: { ...r.sheets, fx: image(r.sheets.fx.width, r.sheets.fx.height) } })
+  const sets = [['sword', ['run']], ['sword', ['idle', 'slash', 'idle']], ['bow', ['idle', 'shoot', 'idle']], ['staff', ['idle', 'cast', 'idle']]]
+  const cast = (result, armed) => sets.map(([weapon, a], i) => ({ who: actor(armed ? result : bare(result), armed ? weapon : undefined, a), x: 38 + i * 78, y: ground }))
+  const grey = cast(drawn), painted = cast(ronin()), armed = cast(ronin(), true)
+  const scene = (label, typed, ms, step, layers) => {
+    const img = stage(w, h, ground)
+    box(img, 0, 0, w, 42, '#16132a'); box(img, 0, 42, w, 1, '#544a7a')
+    let left = typed
+    wish.forEach((line, i) => { const part = line.slice(0, Math.max(0, left)); const end = write(img, part, 10, 9 + i * 14, '#f3ecd0'); if (left >= 0 && left <= line.length && typed < total) box(img, end, 9 + i * 14, 5, 10, '#f5b84a'); left -= line.length })
+    if (label) write(img, label, 10, 52, '#f5b84a')
+    for (const { list, from, to } of layers) for (const { who, x, y } of list) {
+      const p = who.at(ms), cut = { ...p, pixels: p.pixels.map((c, i) => { const px = i % p.width + x - who.origin.x; return px >= from && px < to ? c : null }) }
+      paste(img, cut, x - who.origin.x, y - who.origin.y)
+    }
+    frames.push({ image: enlarge(img, 3), ms: step })
+  }
+  for (let n = 0; n <= total; n += 3) scene('', n, 0, 60, [])
+  scene('', total, 0, 500, [])
+  let ms = 0
+  const go = (count, label, layers) => { for (let i = 0; i < count; i++) { scene(label, total, ms, 80, layers(i / count)); ms += 80 } }
+  go(18, '1. POSES', () => [{ list: grey, from: 0, to: w }])
+  go(18, '2. PAINT', t => { const edge = Math.round(t * w); return [{ list: painted, from: 0, to: edge }, { list: grey, from: edge, to: w }] })
+  go(44, '3. WEAPONS AND EFFECTS', () => [{ list: armed, from: 0, to: w }])
+  save('demo.gif', gif(frames))
+}

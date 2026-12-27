@@ -2,7 +2,11 @@
 
 <p align="center"><b>Describe a fighter. Get every frame, weapon and engine file.</b><br>An agent skill for pixel-art characters that are ready for combat. &nbsp;·&nbsp; <a href="README.tr.md">Türkçe</a></p>
 
----
+```bash
+npx skills add lasombraz/pixel-brawl
+```
+
+<p align="center"><img src="docs/demo.gif" width="100%" alt="A wish is typed. Grey pose figures appear, are painted as a samurai, and get weapons and effects."></p>
 
 ## Say this, get this
 
@@ -53,13 +57,21 @@ The cards, prompts and finished sheets of the samurai are in [`examples`](exampl
 
 ## Install
 
-You need Node 18 or newer. There are no packages to install. Put this folder where your agent looks for skills. For Claude Code that is `~/.claude/skills/pixel-brawl`. Then ask:
+You need Node 18 or newer. There are no packages to install. One command works for Claude Code, Cursor and other agents:
+
+```bash
+npx skills add lasombraz/pixel-brawl
+```
+
+Then ask:
 
 > Use pixel-brawl. Make a ninja with a dark blue hood, a red scarf and a bow, for Godot.
 
+You can also copy this folder into the skills folder of your agent. For Claude Code that is `~/.claude/skills/pixel-brawl`.
+
 For painted characters your agent also needs an image tool. The skill tells it to name the price and wait for your yes.
 
-You can also use it by hand:
+To use it without an agent, clone the repository and run:
 
 ```bash
 # drawn by code
@@ -84,7 +96,7 @@ node src/cli.js collect ninja-paint --out art
 
 ## State
 
-Version 0.1. Painting was tested with one character on Nano Banana 3. The Phaser files were tested with Phaser 3.90. The Godot files have not been opened in Godot yet. Side view only.
+Version 0.1. Painting was tested with one character on Nano Banana 3. Making a character from a photo has not been tested yet. The Phaser files were tested with Phaser 3.90. The Godot files have not been opened in Godot yet. Side view only.
 
 ## License
 
