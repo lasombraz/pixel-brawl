@@ -1,0 +1,23 @@
+{
+  "name": "knight",
+  "rig": "humanoid",
+  "label": {
+    "en": "Knight",
+    "tr": "Şövalye"
+  },
+  "weapons": [
+    "sword",
+    "axe"
+  ],
+  "head": "helm",
+  "outfit": "armor",
+  "build": 1.08,
+  "colors": {
+    "metal": "#aab6cc",
+    "cloth": "#7a2f45",
+    "legs": "#59607a",
+    "boots": "#4a5068",
+    "scarf": "#c23b3b",
+    "eyes": "#ffd24a"
+  }
+}

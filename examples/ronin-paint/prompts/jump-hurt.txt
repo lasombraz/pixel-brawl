@@ -1,0 +1,6 @@
+Picture 1 is the finished character: a young wandering samurai. Black hair in a high topknot with a few loose strands, a white headband, a crimson kimono top with a cream collar and a dark sash, wide navy hakama trousers, straw sandals. Determined face with one visible dark eye, big head and short body.
+Picture 2 is a pose sheet with 8 grey figures, 4 in a row and 2 rows, read from left to right and from top to bottom.
+Paint the character of picture 1 over every figure of picture 2. Figures 1 to 4: the character crouches, rises, hangs in the air and falls. Figures 5 to 8: the character is struck and leans back.
+Each figure keeps its own pose, size and place. The lighter arm and leg are near, the darker ones are far. Face, hair, clothes and colours are the same in all figures and the same as in picture 1. Hands are empty. Do not add, remove, join or move figures. Leave free places empty.
+Real pixel art on a grid of 208 × 117: every pixel is one flat square of the same size, exactly as in the guide. No blur, no gradients, no half pixels. Dark one-pixel outline, light from above left, about 24 colours.
+Keep the background one flat green (#00ff00), without shadow, ground, frame, text or numbers.

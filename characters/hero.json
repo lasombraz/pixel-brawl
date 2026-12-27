@@ -1,0 +1,24 @@
+{
+  "name": "hero",
+  "rig": "humanoid",
+  "label": {
+    "en": "Hero",
+    "tr": "Kahraman"
+  },
+  "weapons": [
+    "sword",
+    "bow",
+    "staff"
+  ],
+  "head": "spiky",
+  "outfit": "tunic",
+  "colors": {
+    "skin": "#f0b48a",
+    "hair": "#8a4a2f",
+    "cloth": "#3f7fc4",
+    "trim": "#f2d27a",
+    "legs": "#4b4a68",
+    "boots": "#6b4430",
+    "scarf": "#d8433f"
+  }
+}

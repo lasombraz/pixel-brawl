@@ -1,0 +1,1682 @@
+{
+ "anims": [
+  {
+   "key": "ronin/idle",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "idle/0",
+     "duration": 139
+    },
+    {
+     "key": "ronin",
+     "frame": "idle/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin",
+     "frame": "idle/2",
+     "duration": 139
+    },
+    {
+     "key": "ronin",
+     "frame": "idle/3",
+     "duration": 139
+    },
+    {
+     "key": "ronin",
+     "frame": "idle/4",
+     "duration": 139
+    },
+    {
+     "key": "ronin",
+     "frame": "idle/5",
+     "duration": 139
+    }
+   ]
+  },
+  {
+   "key": "ronin/run",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "run/0",
+     "duration": 74
+    },
+    {
+     "key": "ronin",
+     "frame": "run/1",
+     "duration": 74
+    },
+    {
+     "key": "ronin",
+     "frame": "run/2",
+     "duration": 74
+    },
+    {
+     "key": "ronin",
+     "frame": "run/3",
+     "duration": 74
+    },
+    {
+     "key": "ronin",
+     "frame": "run/4",
+     "duration": 74
+    },
+    {
+     "key": "ronin",
+     "frame": "run/5",
+     "duration": 74
+    },
+    {
+     "key": "ronin",
+     "frame": "run/6",
+     "duration": 74
+    },
+    {
+     "key": "ronin",
+     "frame": "run/7",
+     "duration": 74
+    }
+   ]
+  },
+  {
+   "key": "ronin/jump",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "jump/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin",
+     "frame": "jump/1",
+     "duration": 89
+    },
+    {
+     "key": "ronin",
+     "frame": "jump/2",
+     "duration": 89
+    },
+    {
+     "key": "ronin",
+     "frame": "jump/3",
+     "duration": 89
+    }
+   ]
+  },
+  {
+   "key": "ronin/slash",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "slash/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin",
+     "frame": "slash/1",
+     "duration": 129
+    },
+    {
+     "key": "ronin",
+     "frame": "slash/2",
+     "duration": 39
+    },
+    {
+     "key": "ronin",
+     "frame": "slash/3",
+     "duration": 59
+    },
+    {
+     "key": "ronin",
+     "frame": "slash/4",
+     "duration": 89
+    },
+    {
+     "key": "ronin",
+     "frame": "slash/5",
+     "duration": 109
+    },
+    {
+     "key": "ronin",
+     "frame": "slash/6",
+     "duration": 79
+    }
+   ]
+  },
+  {
+   "key": "ronin/shoot",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "shoot/0",
+     "duration": 79
+    },
+    {
+     "key": "ronin",
+     "frame": "shoot/1",
+     "duration": 79
+    },
+    {
+     "key": "ronin",
+     "frame": "shoot/2",
+     "duration": 79
+    },
+    {
+     "key": "ronin",
+     "frame": "shoot/3",
+     "duration": 199
+    },
+    {
+     "key": "ronin",
+     "frame": "shoot/4",
+     "duration": 59
+    },
+    {
+     "key": "ronin",
+     "frame": "shoot/5",
+     "duration": 119
+    }
+   ]
+  },
+  {
+   "key": "ronin/cast",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "cast/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin",
+     "frame": "cast/1",
+     "duration": 89
+    },
+    {
+     "key": "ronin",
+     "frame": "cast/2",
+     "duration": 119
+    },
+    {
+     "key": "ronin",
+     "frame": "cast/3",
+     "duration": 159
+    },
+    {
+     "key": "ronin",
+     "frame": "cast/4",
+     "duration": 69
+    },
+    {
+     "key": "ronin",
+     "frame": "cast/5",
+     "duration": 109
+    },
+    {
+     "key": "ronin",
+     "frame": "cast/6",
+     "duration": 89
+    }
+   ]
+  },
+  {
+   "key": "ronin/block",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "block/0",
+     "duration": 79
+    },
+    {
+     "key": "ronin",
+     "frame": "block/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin",
+     "frame": "block/2",
+     "duration": 99
+    }
+   ]
+  },
+  {
+   "key": "ronin/roll",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "roll/0",
+     "duration": 54
+    },
+    {
+     "key": "ronin",
+     "frame": "roll/1",
+     "duration": 54
+    },
+    {
+     "key": "ronin",
+     "frame": "roll/2",
+     "duration": 54
+    },
+    {
+     "key": "ronin",
+     "frame": "roll/3",
+     "duration": 54
+    },
+    {
+     "key": "ronin",
+     "frame": "roll/4",
+     "duration": 54
+    },
+    {
+     "key": "ronin",
+     "frame": "roll/5",
+     "duration": 54
+    },
+    {
+     "key": "ronin",
+     "frame": "roll/6",
+     "duration": 54
+    },
+    {
+     "key": "ronin",
+     "frame": "roll/7",
+     "duration": 54
+    }
+   ]
+  },
+  {
+   "key": "ronin/hurt",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "hurt/0",
+     "duration": 69
+    },
+    {
+     "key": "ronin",
+     "frame": "hurt/1",
+     "duration": 109
+    },
+    {
+     "key": "ronin",
+     "frame": "hurt/2",
+     "duration": 79
+    },
+    {
+     "key": "ronin",
+     "frame": "hurt/3",
+     "duration": 79
+    }
+   ]
+  },
+  {
+   "key": "ronin/die",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin",
+     "frame": "die/0",
+     "duration": 99
+    },
+    {
+     "key": "ronin",
+     "frame": "die/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin",
+     "frame": "die/2",
+     "duration": 159
+    },
+    {
+     "key": "ronin",
+     "frame": "die/3",
+     "duration": 79
+    },
+    {
+     "key": "ronin",
+     "frame": "die/4",
+     "duration": 69
+    },
+    {
+     "key": "ronin",
+     "frame": "die/5",
+     "duration": 69
+    },
+    {
+     "key": "ronin",
+     "frame": "die/6",
+     "duration": 199
+    },
+    {
+     "key": "ronin",
+     "frame": "die/7",
+     "duration": 599
+    }
+   ]
+  },
+  {
+   "key": "ronin_sword/idle",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin_sword",
+     "frame": "idle/0",
+     "duration": 139
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "idle/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "idle/2",
+     "duration": 139
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "idle/3",
+     "duration": 139
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "idle/4",
+     "duration": 139
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "idle/5",
+     "duration": 139
+    }
+   ]
+  },
+  {
+   "key": "ronin_sword/run",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin_sword",
+     "frame": "run/0",
+     "duration": 74
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "run/1",
+     "duration": 74
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "run/2",
+     "duration": 74
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "run/3",
+     "duration": 74
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "run/4",
+     "duration": 74
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "run/5",
+     "duration": 74
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "run/6",
+     "duration": 74
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "run/7",
+     "duration": 74
+    }
+   ]
+  },
+  {
+   "key": "ronin_sword/jump",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_sword",
+     "frame": "jump/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "jump/1",
+     "duration": 89
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "jump/2",
+     "duration": 89
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "jump/3",
+     "duration": 89
+    }
+   ]
+  },
+  {
+   "key": "ronin_sword/slash",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_sword",
+     "frame": "slash/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "slash/1",
+     "duration": 129
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "slash/2",
+     "duration": 39
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "slash/3",
+     "duration": 59
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "slash/4",
+     "duration": 89
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "slash/5",
+     "duration": 109
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "slash/6",
+     "duration": 79
+    }
+   ]
+  },
+  {
+   "key": "ronin_sword/block",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_sword",
+     "frame": "block/0",
+     "duration": 79
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "block/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "block/2",
+     "duration": 99
+    }
+   ]
+  },
+  {
+   "key": "ronin_sword/roll",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_sword",
+     "frame": "roll/0",
+     "duration": 54
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "roll/1",
+     "duration": 54
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "roll/2",
+     "duration": 54
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "roll/3",
+     "duration": 54
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "roll/4",
+     "duration": 54
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "roll/5",
+     "duration": 54
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "roll/6",
+     "duration": 54
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "roll/7",
+     "duration": 54
+    }
+   ]
+  },
+  {
+   "key": "ronin_sword/hurt",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_sword",
+     "frame": "hurt/0",
+     "duration": 69
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "hurt/1",
+     "duration": 109
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "hurt/2",
+     "duration": 79
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "hurt/3",
+     "duration": 79
+    }
+   ]
+  },
+  {
+   "key": "ronin_sword/die",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_sword",
+     "frame": "die/0",
+     "duration": 99
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "die/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "die/2",
+     "duration": 159
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "die/3",
+     "duration": 79
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "die/4",
+     "duration": 69
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "die/5",
+     "duration": 69
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "die/6",
+     "duration": 199
+    },
+    {
+     "key": "ronin_sword",
+     "frame": "die/7",
+     "duration": 599
+    }
+   ]
+  },
+  {
+   "key": "ronin_bow/idle",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin_bow",
+     "frame": "idle/0",
+     "duration": 139
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "idle/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "idle/2",
+     "duration": 139
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "idle/3",
+     "duration": 139
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "idle/4",
+     "duration": 139
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "idle/5",
+     "duration": 139
+    }
+   ]
+  },
+  {
+   "key": "ronin_bow/run",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin_bow",
+     "frame": "run/0",
+     "duration": 74
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "run/1",
+     "duration": 74
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "run/2",
+     "duration": 74
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "run/3",
+     "duration": 74
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "run/4",
+     "duration": 74
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "run/5",
+     "duration": 74
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "run/6",
+     "duration": 74
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "run/7",
+     "duration": 74
+    }
+   ]
+  },
+  {
+   "key": "ronin_bow/jump",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_bow",
+     "frame": "jump/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "jump/1",
+     "duration": 89
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "jump/2",
+     "duration": 89
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "jump/3",
+     "duration": 89
+    }
+   ]
+  },
+  {
+   "key": "ronin_bow/shoot",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_bow",
+     "frame": "shoot/0",
+     "duration": 79
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "shoot/1",
+     "duration": 79
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "shoot/2",
+     "duration": 79
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "shoot/3",
+     "duration": 199
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "shoot/4",
+     "duration": 59
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "shoot/5",
+     "duration": 119
+    }
+   ]
+  },
+  {
+   "key": "ronin_bow/block",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_bow",
+     "frame": "block/0",
+     "duration": 79
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "block/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "block/2",
+     "duration": 99
+    }
+   ]
+  },
+  {
+   "key": "ronin_bow/roll",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_bow",
+     "frame": "roll/0",
+     "duration": 54
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "roll/1",
+     "duration": 54
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "roll/2",
+     "duration": 54
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "roll/3",
+     "duration": 54
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "roll/4",
+     "duration": 54
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "roll/5",
+     "duration": 54
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "roll/6",
+     "duration": 54
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "roll/7",
+     "duration": 54
+    }
+   ]
+  },
+  {
+   "key": "ronin_bow/hurt",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_bow",
+     "frame": "hurt/0",
+     "duration": 69
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "hurt/1",
+     "duration": 109
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "hurt/2",
+     "duration": 79
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "hurt/3",
+     "duration": 79
+    }
+   ]
+  },
+  {
+   "key": "ronin_bow/die",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_bow",
+     "frame": "die/0",
+     "duration": 99
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "die/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "die/2",
+     "duration": 159
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "die/3",
+     "duration": 79
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "die/4",
+     "duration": 69
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "die/5",
+     "duration": 69
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "die/6",
+     "duration": 199
+    },
+    {
+     "key": "ronin_bow",
+     "frame": "die/7",
+     "duration": 599
+    }
+   ]
+  },
+  {
+   "key": "ronin_staff/idle",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin_staff",
+     "frame": "idle/0",
+     "duration": 139
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "idle/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "idle/2",
+     "duration": 139
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "idle/3",
+     "duration": 139
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "idle/4",
+     "duration": 139
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "idle/5",
+     "duration": 139
+    }
+   ]
+  },
+  {
+   "key": "ronin_staff/run",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin_staff",
+     "frame": "run/0",
+     "duration": 74
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "run/1",
+     "duration": 74
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "run/2",
+     "duration": 74
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "run/3",
+     "duration": 74
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "run/4",
+     "duration": 74
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "run/5",
+     "duration": 74
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "run/6",
+     "duration": 74
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "run/7",
+     "duration": 74
+    }
+   ]
+  },
+  {
+   "key": "ronin_staff/jump",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_staff",
+     "frame": "jump/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "jump/1",
+     "duration": 89
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "jump/2",
+     "duration": 89
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "jump/3",
+     "duration": 89
+    }
+   ]
+  },
+  {
+   "key": "ronin_staff/cast",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_staff",
+     "frame": "cast/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "cast/1",
+     "duration": 89
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "cast/2",
+     "duration": 119
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "cast/3",
+     "duration": 159
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "cast/4",
+     "duration": 69
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "cast/5",
+     "duration": 109
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "cast/6",
+     "duration": 89
+    }
+   ]
+  },
+  {
+   "key": "ronin_staff/block",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_staff",
+     "frame": "block/0",
+     "duration": 79
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "block/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "block/2",
+     "duration": 99
+    }
+   ]
+  },
+  {
+   "key": "ronin_staff/roll",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_staff",
+     "frame": "roll/0",
+     "duration": 54
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "roll/1",
+     "duration": 54
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "roll/2",
+     "duration": 54
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "roll/3",
+     "duration": 54
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "roll/4",
+     "duration": 54
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "roll/5",
+     "duration": 54
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "roll/6",
+     "duration": 54
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "roll/7",
+     "duration": 54
+    }
+   ]
+  },
+  {
+   "key": "ronin_staff/hurt",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_staff",
+     "frame": "hurt/0",
+     "duration": 69
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "hurt/1",
+     "duration": 109
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "hurt/2",
+     "duration": 79
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "hurt/3",
+     "duration": 79
+    }
+   ]
+  },
+  {
+   "key": "ronin_staff/die",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_staff",
+     "frame": "die/0",
+     "duration": 99
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "die/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "die/2",
+     "duration": 159
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "die/3",
+     "duration": 79
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "die/4",
+     "duration": 69
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "die/5",
+     "duration": 69
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "die/6",
+     "duration": 199
+    },
+    {
+     "key": "ronin_staff",
+     "frame": "die/7",
+     "duration": 599
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/idle",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "idle/0",
+     "duration": 139
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "idle/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "idle/2",
+     "duration": 139
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "idle/3",
+     "duration": 139
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "idle/4",
+     "duration": 139
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "idle/5",
+     "duration": 139
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/run",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": -1,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "run/0",
+     "duration": 74
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "run/1",
+     "duration": 74
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "run/2",
+     "duration": 74
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "run/3",
+     "duration": 74
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "run/4",
+     "duration": 74
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "run/5",
+     "duration": 74
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "run/6",
+     "duration": 74
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "run/7",
+     "duration": 74
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/jump",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "jump/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "jump/1",
+     "duration": 89
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "jump/2",
+     "duration": 89
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "jump/3",
+     "duration": 89
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/slash",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "slash/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "slash/1",
+     "duration": 129
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "slash/2",
+     "duration": 39
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "slash/3",
+     "duration": 59
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "slash/4",
+     "duration": 89
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "slash/5",
+     "duration": 109
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "slash/6",
+     "duration": 79
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/shoot",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "shoot/0",
+     "duration": 79
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "shoot/1",
+     "duration": 79
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "shoot/2",
+     "duration": 79
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "shoot/3",
+     "duration": 199
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "shoot/4",
+     "duration": 59
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "shoot/5",
+     "duration": 119
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/cast",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "cast/0",
+     "duration": 89
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "cast/1",
+     "duration": 89
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "cast/2",
+     "duration": 119
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "cast/3",
+     "duration": 159
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "cast/4",
+     "duration": 69
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "cast/5",
+     "duration": 109
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "cast/6",
+     "duration": 89
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/block",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "block/0",
+     "duration": 79
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "block/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "block/2",
+     "duration": 99
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/roll",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "roll/0",
+     "duration": 54
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "roll/1",
+     "duration": 54
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "roll/2",
+     "duration": 54
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "roll/3",
+     "duration": 54
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "roll/4",
+     "duration": 54
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "roll/5",
+     "duration": 54
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "roll/6",
+     "duration": 54
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "roll/7",
+     "duration": 54
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/hurt",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "hurt/0",
+     "duration": 69
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "hurt/1",
+     "duration": 109
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "hurt/2",
+     "duration": 79
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "hurt/3",
+     "duration": 79
+    }
+   ]
+  },
+  {
+   "key": "ronin_fx/die",
+   "type": "frame",
+   "frameRate": 1000,
+   "repeat": 0,
+   "frames": [
+    {
+     "key": "ronin_fx",
+     "frame": "die/0",
+     "duration": 99
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "die/1",
+     "duration": 139
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "die/2",
+     "duration": 159
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "die/3",
+     "duration": 79
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "die/4",
+     "duration": 69
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "die/5",
+     "duration": 69
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "die/6",
+     "duration": 199
+    },
+    {
+     "key": "ronin_fx",
+     "frame": "die/7",
+     "duration": 599
+    }
+   ]
+  }
+ ],
+ "globalTimeScale": 1
+}

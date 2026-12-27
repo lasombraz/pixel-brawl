@@ -1,0 +1,638 @@
+{
+ "version": 1,
+ "look": "a young wandering samurai. Black hair in a high topknot with a few loose strands, a white headband, a crimson kimono top with a cream collar and a dark sash, wide navy hakama trousers, straw sandals. Determined face with one visible dark eye, big head and short body.",
+ "key": "#00ff00",
+ "character": {
+  "name": "ronin",
+  "rig": "humanoid",
+  "label": {
+   "en": "Ronin",
+   "tr": "Ronin"
+  },
+  "weapons": [
+   "sword",
+   "bow",
+   "staff"
+  ],
+  "head": "spiky",
+  "outfit": "tunic",
+  "colors": {
+   "skin": "#e8b48c",
+   "hair": "#2a2733",
+   "cloth": "#a8323a",
+   "trim": "#e9d9b0",
+   "legs": "#3a3f55",
+   "boots": "#5b4636",
+   "scarf": null
+  },
+  "effect": "#ffd9a0"
+ },
+ "cards": {
+  "look": {
+   "ratio": "2:3",
+   "width": 36,
+   "height": 54,
+   "step": [
+    36,
+    54
+   ],
+   "slots": [
+    {
+     "action": "idle",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 38,
+     "cellY": 21
+    }
+   ]
+  },
+  "run": {
+   "ratio": "3:2",
+   "width": 174,
+   "height": 116,
+   "step": [
+    43,
+    58
+   ],
+   "slots": [
+    {
+     "action": "run",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 34,
+     "cellY": 18
+    },
+    {
+     "action": "run",
+     "frame": 1,
+     "x": 43,
+     "y": 0,
+     "cellX": 34,
+     "cellY": 18
+    },
+    {
+     "action": "run",
+     "frame": 2,
+     "x": 86,
+     "y": 0,
+     "cellX": 34,
+     "cellY": 18
+    },
+    {
+     "action": "run",
+     "frame": 3,
+     "x": 129,
+     "y": 0,
+     "cellX": 34,
+     "cellY": 18
+    },
+    {
+     "action": "run",
+     "frame": 4,
+     "x": 0,
+     "y": 58,
+     "cellX": 34,
+     "cellY": 18
+    },
+    {
+     "action": "run",
+     "frame": 5,
+     "x": 43,
+     "y": 58,
+     "cellX": 34,
+     "cellY": 18
+    },
+    {
+     "action": "run",
+     "frame": 6,
+     "x": 86,
+     "y": 58,
+     "cellX": 34,
+     "cellY": 18
+    },
+    {
+     "action": "run",
+     "frame": 7,
+     "x": 129,
+     "y": 58,
+     "cellX": 34,
+     "cellY": 18
+    }
+   ]
+  },
+  "roll": {
+   "ratio": "16:9",
+   "width": 224,
+   "height": 126,
+   "step": [
+    56,
+    63
+   ],
+   "slots": [
+    {
+     "action": "roll",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 26,
+     "cellY": 23
+    },
+    {
+     "action": "roll",
+     "frame": 1,
+     "x": 56,
+     "y": 0,
+     "cellX": 26,
+     "cellY": 23
+    },
+    {
+     "action": "roll",
+     "frame": 2,
+     "x": 112,
+     "y": 0,
+     "cellX": 26,
+     "cellY": 23
+    },
+    {
+     "action": "roll",
+     "frame": 3,
+     "x": 168,
+     "y": 0,
+     "cellX": 26,
+     "cellY": 23
+    },
+    {
+     "action": "roll",
+     "frame": 4,
+     "x": 0,
+     "y": 63,
+     "cellX": 26,
+     "cellY": 23
+    },
+    {
+     "action": "roll",
+     "frame": 5,
+     "x": 56,
+     "y": 63,
+     "cellX": 26,
+     "cellY": 23
+    },
+    {
+     "action": "roll",
+     "frame": 6,
+     "x": 112,
+     "y": 63,
+     "cellX": 26,
+     "cellY": 23
+    },
+    {
+     "action": "roll",
+     "frame": 7,
+     "x": 168,
+     "y": 63,
+     "cellX": 26,
+     "cellY": 23
+    }
+   ]
+  },
+  "die": {
+   "ratio": "16:9",
+   "width": 224,
+   "height": 126,
+   "step": [
+    56,
+    63
+   ],
+   "slots": [
+    {
+     "action": "die",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 23,
+     "cellY": 18
+    },
+    {
+     "action": "die",
+     "frame": 1,
+     "x": 56,
+     "y": 0,
+     "cellX": 23,
+     "cellY": 18
+    },
+    {
+     "action": "die",
+     "frame": 2,
+     "x": 112,
+     "y": 0,
+     "cellX": 23,
+     "cellY": 18
+    },
+    {
+     "action": "die",
+     "frame": 3,
+     "x": 168,
+     "y": 0,
+     "cellX": 23,
+     "cellY": 18
+    },
+    {
+     "action": "die",
+     "frame": 4,
+     "x": 0,
+     "y": 63,
+     "cellX": 23,
+     "cellY": 18
+    },
+    {
+     "action": "die",
+     "frame": 5,
+     "x": 56,
+     "y": 63,
+     "cellX": 23,
+     "cellY": 18
+    },
+    {
+     "action": "die",
+     "frame": 6,
+     "x": 112,
+     "y": 63,
+     "cellX": 23,
+     "cellY": 18
+    },
+    {
+     "action": "die",
+     "frame": 7,
+     "x": 168,
+     "y": 63,
+     "cellX": 23,
+     "cellY": 18
+    }
+   ]
+  },
+  "slash": {
+   "ratio": "16:9",
+   "width": 208,
+   "height": 117,
+   "step": [
+    52,
+    58
+   ],
+   "slots": [
+    {
+     "action": "slash",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 28,
+     "cellY": 19
+    },
+    {
+     "action": "slash",
+     "frame": 1,
+     "x": 52,
+     "y": 0,
+     "cellX": 28,
+     "cellY": 19
+    },
+    {
+     "action": "slash",
+     "frame": 2,
+     "x": 104,
+     "y": 0,
+     "cellX": 28,
+     "cellY": 19
+    },
+    {
+     "action": "slash",
+     "frame": 3,
+     "x": 156,
+     "y": 0,
+     "cellX": 28,
+     "cellY": 19
+    },
+    {
+     "action": "slash",
+     "frame": 4,
+     "x": 0,
+     "y": 58,
+     "cellX": 28,
+     "cellY": 19
+    },
+    {
+     "action": "slash",
+     "frame": 5,
+     "x": 52,
+     "y": 58,
+     "cellX": 28,
+     "cellY": 19
+    },
+    {
+     "action": "slash",
+     "frame": 6,
+     "x": 104,
+     "y": 58,
+     "cellX": 28,
+     "cellY": 19
+    }
+   ]
+  },
+  "cast": {
+   "ratio": "3:2",
+   "width": 165,
+   "height": 110,
+   "step": [
+    41,
+    55
+   ],
+   "slots": [
+    {
+     "action": "cast",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 33,
+     "cellY": 21
+    },
+    {
+     "action": "cast",
+     "frame": 1,
+     "x": 41,
+     "y": 0,
+     "cellX": 33,
+     "cellY": 21
+    },
+    {
+     "action": "cast",
+     "frame": 2,
+     "x": 82,
+     "y": 0,
+     "cellX": 33,
+     "cellY": 21
+    },
+    {
+     "action": "cast",
+     "frame": 3,
+     "x": 123,
+     "y": 0,
+     "cellX": 33,
+     "cellY": 21
+    },
+    {
+     "action": "cast",
+     "frame": 4,
+     "x": 0,
+     "y": 55,
+     "cellX": 33,
+     "cellY": 21
+    },
+    {
+     "action": "cast",
+     "frame": 5,
+     "x": 41,
+     "y": 55,
+     "cellX": 33,
+     "cellY": 21
+    },
+    {
+     "action": "cast",
+     "frame": 6,
+     "x": 82,
+     "y": 55,
+     "cellX": 33,
+     "cellY": 21
+    }
+   ]
+  },
+  "idle": {
+   "ratio": "1:1",
+   "width": 108,
+   "height": 108,
+   "step": [
+    36,
+    54
+   ],
+   "slots": [
+    {
+     "action": "idle",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 38,
+     "cellY": 21
+    },
+    {
+     "action": "idle",
+     "frame": 1,
+     "x": 36,
+     "y": 0,
+     "cellX": 38,
+     "cellY": 21
+    },
+    {
+     "action": "idle",
+     "frame": 2,
+     "x": 72,
+     "y": 0,
+     "cellX": 38,
+     "cellY": 21
+    },
+    {
+     "action": "idle",
+     "frame": 3,
+     "x": 0,
+     "y": 54,
+     "cellX": 38,
+     "cellY": 21
+    },
+    {
+     "action": "idle",
+     "frame": 4,
+     "x": 36,
+     "y": 54,
+     "cellX": 38,
+     "cellY": 21
+    },
+    {
+     "action": "idle",
+     "frame": 5,
+     "x": 72,
+     "y": 54,
+     "cellX": 38,
+     "cellY": 21
+    }
+   ]
+  },
+  "shoot": {
+   "ratio": "5:4",
+   "width": 135,
+   "height": 108,
+   "step": [
+    45,
+    54
+   ],
+   "slots": [
+    {
+     "action": "shoot",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 32,
+     "cellY": 21
+    },
+    {
+     "action": "shoot",
+     "frame": 1,
+     "x": 45,
+     "y": 0,
+     "cellX": 32,
+     "cellY": 21
+    },
+    {
+     "action": "shoot",
+     "frame": 2,
+     "x": 90,
+     "y": 0,
+     "cellX": 32,
+     "cellY": 21
+    },
+    {
+     "action": "shoot",
+     "frame": 3,
+     "x": 0,
+     "y": 54,
+     "cellX": 32,
+     "cellY": 21
+    },
+    {
+     "action": "shoot",
+     "frame": 4,
+     "x": 45,
+     "y": 54,
+     "cellX": 32,
+     "cellY": 21
+    },
+    {
+     "action": "shoot",
+     "frame": 5,
+     "x": 90,
+     "y": 54,
+     "cellX": 32,
+     "cellY": 21
+    }
+   ]
+  },
+  "jump-hurt": {
+   "ratio": "16:9",
+   "width": 208,
+   "height": 117,
+   "step": [
+    52,
+    58
+   ],
+   "slots": [
+    {
+     "action": "jump",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 24,
+     "cellY": 17
+    },
+    {
+     "action": "jump",
+     "frame": 1,
+     "x": 52,
+     "y": 0,
+     "cellX": 24,
+     "cellY": 17
+    },
+    {
+     "action": "jump",
+     "frame": 2,
+     "x": 104,
+     "y": 0,
+     "cellX": 24,
+     "cellY": 17
+    },
+    {
+     "action": "jump",
+     "frame": 3,
+     "x": 156,
+     "y": 0,
+     "cellX": 24,
+     "cellY": 17
+    },
+    {
+     "action": "hurt",
+     "frame": 0,
+     "x": 0,
+     "y": 58,
+     "cellX": 24,
+     "cellY": 17
+    },
+    {
+     "action": "hurt",
+     "frame": 1,
+     "x": 52,
+     "y": 58,
+     "cellX": 24,
+     "cellY": 17
+    },
+    {
+     "action": "hurt",
+     "frame": 2,
+     "x": 104,
+     "y": 58,
+     "cellX": 24,
+     "cellY": 17
+    },
+    {
+     "action": "hurt",
+     "frame": 3,
+     "x": 156,
+     "y": 58,
+     "cellX": 24,
+     "cellY": 17
+    }
+   ]
+  },
+  "block": {
+   "ratio": "3:2",
+   "width": 114,
+   "height": 76,
+   "step": [
+    38,
+    76
+   ],
+   "slots": [
+    {
+     "action": "block",
+     "frame": 0,
+     "x": 0,
+     "y": 0,
+     "cellX": 34,
+     "cellY": 11
+    },
+    {
+     "action": "block",
+     "frame": 1,
+     "x": 38,
+     "y": 0,
+     "cellX": 34,
+     "cellY": 11
+    },
+    {
+     "action": "block",
+     "frame": 2,
+     "x": 76,
+     "y": 0,
+     "cellX": 34,
+     "cellY": 11
+    }
+   ]
+  }
+ }
+}

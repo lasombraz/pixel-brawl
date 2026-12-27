@@ -1,0 +1,24 @@
+{
+  "name": "archer",
+  "rig": "humanoid",
+  "label": {
+    "en": "Archer",
+    "tr": "Okçu"
+  },
+  "weapons": [
+    "bow",
+    "sword"
+  ],
+  "head": "long",
+  "outfit": "tunic",
+  "effect": "#8be36b",
+  "colors": {
+    "skin": "#f6c9a4",
+    "hair": "#e0a03a",
+    "cloth": "#4f8f4a",
+    "trim": "#e8d9a0",
+    "legs": "#6b5540",
+    "boots": "#5b3b28",
+    "scarf": "#2f6a5a"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "skeleton",
+  "rig": "humanoid",
+  "label": {
+    "en": "Skeleton",
+    "tr": "İskelet"
+  },
+  "weapons": [
+    "sword",
+    "axe"
+  ],
+  "actions": [
+    "idle",
+    "run",
+    "slash",
+    "block",
+    "hurt",
+    "die"
+  ],
+  "head": "skull",
+  "body": "bones",
+  "effect": "#e05a5a",
+  "weaponColors": {
+    "blade": "#9a8f86",
+    "gold": "#8a6a3a"
+  },
+  "colors": {
+    "skin": "#e4dcc4",
+    "eyes": "#ff5a4a",
+    "scarf": null
+  }
+}

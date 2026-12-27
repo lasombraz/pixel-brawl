@@ -1,0 +1,7 @@
+{
+  "name": "slime",
+  "rig": "slime",
+  "label": { "en": "Slime", "tr": "Slime" },
+  "weapons": [],
+  "colors": { "body": "#5fc65a" }
+}

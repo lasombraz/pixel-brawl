@@ -1,0 +1,13 @@
+{
+  "name": "pixel-brawl",
+  "version": "0.1.0",
+  "description": "Agent skill that makes combat-ready pixel-art characters, painted by any image model or drawn by code",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "bin": { "pixel-brawl": "src/cli.js" },
+  "scripts": {
+    "build": "node src/cli.js build --all",
+    "test": "node --test"
+  }
+}

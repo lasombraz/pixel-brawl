@@ -1,0 +1,4 @@
+node_modules/
+out/
+# Pictures from the image model are large. The finished sheets are kept.
+**/*-paint/raw/

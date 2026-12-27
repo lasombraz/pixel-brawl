@@ -1,0 +1,5 @@
+The attached picture is a pose guide: a grey figure seen from the side, looking right.
+Paint this character over the guide: a young wandering samurai. Black hair in a high topknot with a few loose strands, a white headband, a crimson kimono top with a cream collar and a dark sash, wide navy hakama trousers, straw sandals. Determined face with one visible dark eye, big head and short body.
+Keep the pose, the size, the place and the direction of the guide. Hands are empty, because weapons are added later. Hair, hood or cape may stand out a little from the outline.
+Real pixel art on a grid of 36 × 54: every pixel is one flat square of the same size, exactly as in the guide. No blur, no gradients, no half pixels. Dark one-pixel outline, light from above left, about 24 colours.
+Keep the background one flat green (#00ff00), without shadow, ground, frame, text or numbers.

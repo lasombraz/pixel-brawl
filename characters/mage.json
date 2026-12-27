@@ -1,0 +1,26 @@
+{
+  "name": "mage",
+  "rig": "humanoid",
+  "label": {
+    "en": "Mage",
+    "tr": "Büyücü"
+  },
+  "weapons": [
+    "staff"
+  ],
+  "head": "hood",
+  "outfit": "robe",
+  "effect": "#b06bf0",
+  "weaponColors": {
+    "orb": "#b06bf0"
+  },
+  "colors": {
+    "skin": "#c98a5e",
+    "cloth": "#6a4bb0",
+    "trim": "#f2c14e",
+    "legs": "#3f3560",
+    "boots": "#5a3a50",
+    "scarf": null,
+    "eyes": "#2a1a40"
+  }
+}
