@@ -8,10 +8,10 @@
     "node": ">=18"
   },
   "bin": {
-    "pixel-brawl": "src/cli.js"
+    "pixel-brawl": "src/cli.mjs"
   },
   "scripts": {
-    "build": "node src/cli.js build --all",
+    "build": "node src/cli.mjs build --all",
     "test": "node --test"
   },
   "keywords": [

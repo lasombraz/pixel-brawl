@@ -75,12 +75,12 @@ To use it without an agent, clone the repository and run:
 
 ```bash
 # drawn by code
-node src/cli.js new ninja --from archer
-node src/cli.js build ninja.json --out art
+node src/cli.mjs new ninja --from archer
+node src/cli.mjs build ninja.json --out art
 
 # painted by a model
-node src/cli.js paint ninja.json --look "a ninja with a dark blue hood and a red scarf"
-node src/cli.js collect ninja-paint --out art
+node src/cli.mjs paint ninja.json --look "a ninja with a dark blue hood and a red scarf"
+node src/cli.mjs collect ninja-paint --out art
 ```
 
 ## What lands in your project

@@ -1,4 +1,4 @@
-import { stamp } from './canvas.js'
+import { stamp } from './canvas.mjs'
 
 // All heads look right. s S d: skin, h H g: hair, e: eye, w: eye light, m: mouth, a A b: metal or cloth.
 export const heads = {

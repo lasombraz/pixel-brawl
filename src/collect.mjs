@@ -1,10 +1,10 @@
 // Turns painted cards back into clean pixels: grid, background, place, palette, checks.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { rigs, render, validate } from './build.js'
-import { mannequin, guideFrame } from './cards.js'
-import { unpng } from './unpng.js'
-import { image, enlarge, png } from './png.js'
+import { rigs, render, validate } from './build.mjs'
+import { mannequin, guideFrame } from './cards.mjs'
+import { unpng } from './unpng.mjs'
+import { image, enlarge, png } from './png.mjs'
 
 const rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16))
 const hex = c => '#' + c.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('')

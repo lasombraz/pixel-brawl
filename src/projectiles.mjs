@@ -1,4 +1,4 @@
-import { Canvas, ramp } from './canvas.js'
+import { Canvas, ramp } from './canvas.mjs'
 
 const canvas = (w, h) => new Canvas(w, h, w / 2, h / 2)
 const picture = (c, options) => ({ width: c.width, height: c.height, pixels: c.finish(options) })

@@ -1,9 +1,9 @@
 // Draws the moving pictures of the README from the drawing engine and from the painted example.
 import { readFileSync, writeFileSync } from 'node:fs'
-import { unpng } from '../src/unpng.js'
-import { readSpec, render, flat } from '../src/build.js'
-import { drawCard, layOut, mannequin } from '../src/cards.js'
-import { image, paste, enlarge, apng, png } from '../src/png.js'
+import { unpng } from '../src/unpng.mjs'
+import { readSpec, render, flat } from '../src/build.mjs'
+import { drawCard, layOut, mannequin } from '../src/cards.mjs'
+import { image, paste, enlarge, apng, png } from '../src/png.mjs'
 
 const spec = name => readSpec(new URL(`../characters/${name}.json`, import.meta.url))
 const save = (name, data) => { writeFileSync(new URL(name, import.meta.url), data); console.log(`docs/${name} ${Math.round(data.length / 1024)} KB`) }

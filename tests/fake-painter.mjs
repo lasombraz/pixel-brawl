@@ -1,8 +1,8 @@
 // Stands in for an image model: paints another character over the cards and spoils the picture the way models do.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { drawCard } from '../src/cards.js'
-import { png } from '../src/png.js'
+import { drawCard } from '../src/cards.mjs'
+import { png } from '../src/png.mjs'
 
 export const paintAll = (dir, { shift = 0.3, blur = 1, noise = 10, tint = 14, wide = 2048, slip = 1, only } = {}) => {
   const job = JSON.parse(readFileSync(join(dir, 'job.json'), 'utf8')), key = { '#ff00ff': 'magenta', '#00ff00': 'green', '#00ffff': 'cyan' }[job.key]

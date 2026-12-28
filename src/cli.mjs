@@ -2,13 +2,13 @@
 import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { readSpec, render, rigs, write } from './build.js'
-import { weaponKinds } from './humanoid.js'
-import { heads } from './stamps.js'
-import { arrow, bolt } from './projectiles.js'
-import { png } from './png.js'
-import { prepare } from './cards.js'
-import { collect } from './collect.js'
+import { readSpec, render, rigs, write } from './build.mjs'
+import { weaponKinds } from './humanoid.mjs'
+import { heads } from './stamps.mjs'
+import { arrow, bolt } from './projectiles.mjs'
+import { png } from './png.mjs'
+import { prepare } from './cards.mjs'
+import { collect } from './collect.mjs'
 
 const examples = join(dirname(fileURLToPath(import.meta.url)), '..', 'characters')
 const help = `pixel-brawl: combat-ready pixel characters, painted by an image model or drawn by code

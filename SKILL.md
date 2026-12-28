@@ -21,14 +21,14 @@ Paint when the user wants a look of their own and an image tool is available. Dr
 
 ## Painted
 
-1. Make the character file: `node <skill>/src/cli.js new ronin --from hero`. Its colours do not matter for a humanoid, except `effect` and `weaponColors`. `weapons` and `actions` decide how many pictures are needed, so leave out what the game does not use.
+1. Make the character file: `node <skill>/src/cli.mjs new ronin --from hero`. Its colours do not matter for a humanoid, except `effect` and `weaponColors`. `weapons` and `actions` decide how many pictures are needed, so leave out what the game does not use.
 2. Write the look in one or two English sentences: hair, face, clothes, colours. Do not mention a weapon, because weapons are added as layers.
-   `node <skill>/src/cli.js paint ronin.json --look "a young samurai, black topknot, white headband, crimson kimono, navy hakama"`
+   `node <skill>/src/cli.mjs paint ronin.json --look "a young samurai, black topknot, white headband, crimson kimono, navy hakama"`
    Add `--photo` when the user gives a picture of the character. Add `--key green` or `cyan` if the look contains pink or purple.
 3. The command lists every picture with its shape, sources and prompt file. **Tell the user the number of pictures and the price, and wait for a yes before you pay for anything.**
 4. Paint `look` first, from `cards/look.png` and `prompts/look.txt`. Save it as `raw/look.png`. Show it to the user. Everything else copies it, so change it now if it is wrong.
 5. Paint the other cards, several at a time. Picture 1 is `raw/look.png`, picture 2 is the card. Send the prompt file unchanged, ask for the listed shape and for PNG. 2K is safe for all cards. 1K is enough while one card pixel gets 6 or more pixels.
-6. `node <skill>/src/cli.js collect ronin-paint --out art`. It finds the pixel grid, removes the background, moves each figure onto its pose, gives all frames one palette and adds weapons and effects.
+6. `node <skill>/src/cli.mjs collect ronin-paint --out art`. It finds the pixel grid, removes the background, moves each figure onto its pose, gives all frames one palette and adds weapons and effects.
 7. A line with `!` names a card that must be painted again. A line with `?` names a frame to look at.
 8. **Look at the pictures in `ronin-paint/check` yourself.** The guide is above, the painted frame below. Look for a changed face, a missing limb, or a hand that holds something. Paint only the bad card again, and ask first if that costs more than the user agreed to.
 
@@ -36,10 +36,10 @@ Paint when the user wants a look of their own and an image tool is available. Dr
 
 ## Drawn
 
-1. Run `node <skill>/src/cli.js list` to see the heads, outfits, weapons, actions and examples.
-2. Choose the nearest example (`hero`, `knight`, `mage`, `archer`, `skeleton`, `slime`) and copy it: `node <skill>/src/cli.js new ninja --from archer`. This writes `ninja.json` in the current folder.
+1. Run `node <skill>/src/cli.mjs list` to see the heads, outfits, weapons, actions and examples.
+2. Choose the nearest example (`hero`, `knight`, `mage`, `archer`, `skeleton`, `slime`) and copy it: `node <skill>/src/cli.mjs new ninja --from archer`. This writes `ninja.json` in the current folder.
 3. Edit the JSON to fit what the user described. If the wish is vague, pick something sensible and show it. A new try is free and takes about a second.
-4. Run `node <skill>/src/cli.js build ninja.json --out art`.
+4. Run `node <skill>/src/cli.mjs build ninja.json --out art`.
 5. Fix every line that begins with `!`. It names the action and the frame.
 6. **Look at the result yourself** before you show it. Open `art/ninja/ninja_<weapon>_flat.png`, or `art/ninja/ninja.png` if there is no weapon. Check that the face is readable, that the clothes stand out from the skin and that the outline is visible on the background of the game.
 7. Show the user `ninja_preview.png`. It is an animated PNG and moves in a browser.
@@ -104,9 +104,9 @@ body.play('ninja/shoot'); weapon.play('ninja_bow/shoot'); fx.play('ninja_fx/shoo
 
 ## Going further
 
-- **New move:** add an entry to `src/poses.js`. A pose gives the hip, the feet, both hands and the weapon angle. Knees and elbows follow by themselves. Add its damage frames to `hits`.
-- **New head or weapon:** add a letter drawing to `src/stamps.js`. For a weapon, also add it to `weaponKinds` and the tip length in `src/humanoid.js`.
-- **New monster shape:** copy the structure of `src/slime.js` and register it in `rigs` in `src/build.js`.
+- **New move:** add an entry to `src/poses.mjs`. A pose gives the hip, the feet, both hands and the weapon angle. Knees and elbows follow by themselves. Add its damage frames to `hits`.
+- **New head or weapon:** add a letter drawing to `src/stamps.mjs`. For a weapon, also add it to `weaponKinds` and the tip length in `src/humanoid.mjs`.
+- **New monster shape:** copy the structure of `src/slime.mjs` and register it in `rigs` in `src/build.mjs`.
 - Run `npm test` after such a change and look at the sheet.
 
 ## Limits

@@ -1,10 +1,10 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { humanoid, weaponKinds } from './humanoid.js'
-import { slime } from './slime.js'
-import { heads } from './stamps.js'
-import { image, paste, enlarge, png, apng } from './png.js'
-import { phaserAtlas, phaserAnims, godotFrames } from './engines.js'
+import { humanoid, weaponKinds } from './humanoid.mjs'
+import { slime } from './slime.mjs'
+import { heads } from './stamps.mjs'
+import { image, paste, enlarge, png, apng } from './png.mjs'
+import { phaserAtlas, phaserAnims, godotFrames } from './engines.mjs'
 
 export const rigs = { humanoid, slime }
 

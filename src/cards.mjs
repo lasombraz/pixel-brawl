@@ -1,8 +1,8 @@
 // Lays frames out on cards that an image model paints over. A card is small and is enlarged by a whole number.
 import { mkdirSync, writeFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { rigs } from './build.js'
-import { image, enlarge, png } from './png.js'
+import { rigs } from './build.mjs'
+import { image, enlarge, png } from './png.mjs'
 
 const keys = { magenta: '#ff00ff', green: '#00ff00', cyan: '#00ffff' }
 const ratios = [[1, 1], [5, 4], [4, 3], [3, 2], [16, 9]]

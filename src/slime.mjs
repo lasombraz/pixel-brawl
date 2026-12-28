@@ -1,4 +1,4 @@
-import { Canvas, ramp } from './canvas.js'
+import { Canvas, ramp } from './canvas.mjs'
 
 export const cell = { width: 64, height: 56, originX: 32, originY: 48 }
 const { PI, sin, cos, hypot } = Math

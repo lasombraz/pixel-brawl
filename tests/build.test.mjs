@@ -6,13 +6,13 @@ import { spawnSync } from 'node:child_process'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { readSpec, render, validate, write } from '../src/build.js'
+import { readSpec, render, validate, write } from '../src/build.mjs'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const specs = readdirSync(join(root, 'characters')).map(f => readSpec(join(root, 'characters', f)))
 const results = Object.fromEntries(specs.map(s => [s.name, render(s)]))
 const temp = t => { const dir = mkdtempSync(join(tmpdir(), 'pixel-brawl-')); t.after(() => rmSync(dir, { recursive: true, force: true })); return dir }
-const run = (args, cwd = root) => spawnSync(process.execPath, [join(root, 'src/cli.js'), ...args], { cwd, encoding: 'utf8' })
+const run = (args, cwd = root) => spawnSync(process.execPath, [join(root, 'src/cli.mjs'), ...args], { cwd, encoding: 'utf8' })
 
 for (const [name, result] of Object.entries(results)) test(`${name} has no clipped, empty or floating frames`, () => assert.deepEqual(result.warnings, []))
 

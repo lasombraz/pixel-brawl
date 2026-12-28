@@ -1,6 +1,6 @@
-import { Canvas, ramp, mix } from './canvas.js'
-import { heads, weaponStamps } from './stamps.js'
-import { poses, looping, hits } from './poses.js'
+import { Canvas, ramp, mix } from './canvas.mjs'
+import { heads, weaponStamps } from './stamps.mjs'
+import { poses, looping, hits } from './poses.mjs'
 
 export const cell = { width: 112, height: 80, originX: 52, originY: 68 }
 const { sin, cos, hypot, atan2, acos, max, min, PI } = Math
